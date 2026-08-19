@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120">
+<rect width="420" height="120" fill="none"/>
+<g fill="none" stroke="#C6A15B" stroke-width="3">
+<path d="M32 83V40l28-20 28 20v43"/>
+<path d="M48 83V55h24v28"/>
+<path d="M91 83V47l23-16 23 16v36"/>
+</g>
+<text x="142" y="58" fill="#F8F4EC" font-family="Georgia,serif" font-size="31" letter-spacing="3">KAINAT</text>
+<text x="143" y="84" fill="#C6A15B" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">PROPERTIES</text>
+</svg>

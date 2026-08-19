@@ -1,0 +1,1 @@
+Kainat Properties complete responsive website. Open index.html. Replace demo property data, testimonials, stats and legal text with verified client information before launch. Hero image included in assets/hero-agent.png. WhatsApp: +92 304 0882985 | Email: investwithkainat@gmail.com

@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kainat Properties | Find the Right Property. Make the Right Investment.</title>
+<meta name="description" content="Kainat Properties is a professional, women-led real estate company in Pakistan helping clients discover trusted property and investment opportunities." />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Kainat Properties | Trusted Real Estate Solutions" />
+<meta property="og:description" content="Discover carefully selected real estate opportunities with Kainat Properties." />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  :root{
+    --charcoal:#181512;
+    --charcoal-2:#221E19;
+    --ivory:#F8F4EC;
+    --ivory-2:#F1EBDD;
+    --gold:#C6A15B;
+    --gold-light:#DEC088;
+    --beige:#E7DFCE;
+    --taupe:#8B8071;
+    --taupe-dark:#5C5548;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    background:var(--ivory);
+    color:var(--charcoal);
+    -webkit-font-smoothing:antialiased;
+  }
+  .font-display{font-family:'Playfair Display',serif;}
+  .tracking-widest2{letter-spacing:0.28em;}
+  .text-gold{color:var(--gold);}
+  .bg-charcoal{background-color:var(--charcoal);}
+  .bg-charcoal2{background-color:var(--charcoal-2);}
+  .bg-ivory{background-color:var(--ivory);}
+  .bg-ivory2{background-color:var(--ivory-2);}
+  .bg-gold{background-color:var(--gold);}
+  .bg-beige{background-color:var(--beige);}
+  .border-gold{border-color:var(--gold);}
+
+  .gold-line{
+    width:44px;height:1px;background:var(--gold);
+  }
+
+  /* Navbar */
+  #navbar{
+    transition:all .4s ease;
+    background:rgba(24,21,18,0.92);
+    backdrop-filter:blur(10px);
+  }
+  #navbar.scrolled{
+    padding-top:.55rem;padding-bottom:.55rem;
+    background:rgba(24,21,18,0.97);
+    box-shadow:0 8px 30px rgba(0,0,0,.25);
+  }
+  .nav-link{
+    position:relative;
+    color:var(--ivory-2);
+    opacity:.85;
+  }
+  .nav-link:hover{opacity:1;color:var(--gold-light);}
+  .nav-link::after{
+    content:'';position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--gold);
+    transition:width .3s ease;
+  }
+  .nav-link:hover::after{width:100%;}
+
+  .btn-gold{
+    background:var(--gold);
+    color:var(--charcoal);
+    transition:all .3s ease;
+  }
+  .btn-gold:hover{background:var(--gold-light);transform:translateY(-1px);}
+
+  .btn-outline{
+    border:1px solid rgba(248,244,236,.35);
+    color:var(--ivory);
+    transition:all .3s ease;
+  }
+  .btn-outline:hover{border-color:var(--gold);color:var(--gold-light);}
+
+  /* Hero */
+  .hero-photo{
+    background-image:url('assets/hero-agent.png');
+    background-size:cover;
+    background-position:center top;
+  }
+
+  /* fade in on scroll */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease, transform .8s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  .prop-card img{transition:transform .6s ease;}
+  .prop-card:hover img{transform:scale(1.06);}
+
+  .whatsapp-fab{
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+
+  ::selection{background:var(--gold-light);color:var(--charcoal);}
+
+  input[type=text], input[type=number], select{
+    font-family:'Inter',sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal{transition:none;opacity:1;transform:none;}
+    .prop-card img{transition:none;}
+  }
+</style>
+
+<style>
+/* Mobile/tablet responsive polish */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+img{max-width:100%;height:auto}
+@media(max-width:1023px){
+  #navbar .max-w-7xl{padding-left:18px!important;padding-right:18px!important}
+  .hero-photo{min-height:78svh!important;background-position:center!important}
+  h1{font-size:clamp(2.6rem,9vw,4.5rem)!important;line-height:1.06!important}
+  h2{font-size:clamp(2rem,7vw,3.2rem)!important;line-height:1.1!important}
+}
+@media(max-width:767px){
+  body{padding-bottom:60px}
+  #navbar{padding-top:12px!important;padding-bottom:12px!important}
+  .hero-photo{min-height:70svh!important;background-position:55% center!important}
+  section .max-w-7xl,section .max-w-6xl{padding-left:18px!important;padding-right:18px!important}
+  .py-24,.py-28,.py-32{padding-top:4.5rem!important;padding-bottom:4.5rem!important}
+  .pt-36{padding-top:7.5rem!important}
+  .pb-20{padding-bottom:3.5rem!important}
+  #featuredGrid{grid-template-columns:1fr!important}
+  #featuredGrid .h-72{height:230px!important}
+  #homeSearch{grid-template-columns:1fr!important}
+  #homeSearch>*{min-width:0}
+  footer{padding-bottom:85px!important}
+  .fixed.bottom-0{height:60px}
+  .fixed.bottom-0 a{display:flex;align-items:center;justify-content:center;min-height:60px}
+}
+@media(max-width:480px){
+  .hero-photo{min-height:65svh!important;background-position:58% center!important}
+  h1{font-size:clamp(2.25rem,11vw,3.2rem)!important}
+  h2{font-size:clamp(1.9rem,9vw,2.5rem)!important}
+  #homeSearch>div,#homeSearch>button{padding:15px!important}
+  .btn-gold,.btn-outline{min-height:46px;display:inline-flex;align-items:center;justify-content:center}
+}
+</style>
+</head>
+<body class="bg-ivory">
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar" class="fixed top-0 left-0 w-full z-50 py-4">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2">
+      <span class="font-display text-2xl tracking-wide text-ivory">KAINAT</span>
+      <span class="font-display text-2xl tracking-wide text-gold">.</span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-9 text-[13px] tracking-widest2 uppercase">
+      <a href="#" class="nav-link">Home</a>
+      <a href="#properties" class="nav-link">Properties</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#investment" class="nav-link">Investment</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="#properties" class="btn-outline text-[12px] tracking-widest2 uppercase px-5 py-2.5">View Properties</a>
+      <a href="https://wa.me/923040882985?text=Assalam%20o%20Alaikum%2C%20I%20am%20interested%20in%20learning%20more%20about%20Kainat%20Properties." target="_blank" class="btn-gold text-[12px] tracking-widest2 uppercase px-5 py-2.5 font-medium flex items-center gap-2">
+        WhatsApp Us
+      </a>
+    </div>
+
+    <button id="menuBtn" class="lg:hidden text-ivory p-2" aria-label="Open menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="lg:hidden hidden bg-charcoal border-t border-white/10 mt-4">
+    <div class="flex flex-col px-6 py-6 gap-5 text-sm tracking-widest2 uppercase">
+      <a href="#" class="text-ivory-2">Home</a>
+      <a href="#properties" class="text-ivory-2">Properties</a>
+      <a href="#about" class="text-ivory-2">About</a>
+      <a href="#services" class="text-ivory-2">Services</a>
+      <a href="#investment" class="text-ivory-2">Investment</a>
+      <a href="#contact" class="text-ivory-2">Contact</a>
+      <a href="https://wa.me/923040882985" class="btn-gold text-center py-3 mt-2 font-medium normal-case tracking-normal">WhatsApp Us</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="relative min-h-[100svh] hero-photo" aria-label="Kainat Properties hero image"></section>
+
+<!-- ============ PROPERTY SEARCH PANEL ============ -->
+<section class="relative z-20 -mt-10 md:-mt-14 px-5 md:px-8">
+  <div class="max-w-6xl mx-auto bg-charcoal shadow-2xl reveal">
+    <form class="grid grid-cols-1 md:grid-cols-6 gap-px bg-white/10">
+      <div class="bg-charcoal p-5">
+        <label class="block text-[10px] tracking-widest2 uppercase text-gold mb-2">Property Type</label>
+        <select class="w-full bg-transparent text-ivory text-sm outline-none">
+          <option class="text-charcoal">Any Type</option>
+          <option class="text-charcoal">House</option>
+          <option class="text-charcoal">Apartment</option>
+          <option class="text-charcoal">Plot</option>
+          <option class="text-charcoal">Commercial</option>
+          <option class="text-charcoal">Farmhouse</option>
+        </select>
+      </div>
+      <div class="bg-charcoal p-5">
+        <label class="block text-[10px] tracking-widest2 uppercase text-gold mb-2">Purpose</label>
+        <select class="w-full bg-transparent text-ivory text-sm outline-none">
+          <option class="text-charcoal">Buy</option>
+          <option class="text-charcoal">Sell</option>
+          <option class="text-charcoal">Rent</option>
+          <option class="text-charcoal">Invest</option>
+        </select>
+      </div>
+      <div class="bg-charcoal p-5">
+        <label class="block text-[10px] tracking-widest2 uppercase text-gold mb-2">Location</label>
+        <input type="text" placeholder="City / Area" class="w-full bg-transparent text-ivory text-sm outline-none placeholder:text-ivory-2/40" />
+      </div>
+      <div class="bg-charcoal p-5">
+        <label class="block text-[10px] tracking-widest2 uppercase text-gold mb-2">Min Price</label>
+        <input type="text" placeholder="PKR" class="w-full bg-transparent text-ivory text-sm outline-none placeholder:text-ivory-2/40" />
+      </div>
+      <div class="bg-charcoal p-5">
+        <label class="block text-[10px] tracking-widest2 uppercase text-gold mb-2">Bedrooms</label>
+        <select class="w-full bg-transparent text-ivory text-sm outline-none">
+          <option class="text-charcoal">Any</option>
+          <option class="text-charcoal">1+</option>
+          <option class="text-charcoal">2+</option>
+          <option class="text-charcoal">3+</option>
+          <option class="text-charcoal">4+</option>
+          <option class="text-charcoal">5+</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-gold text-[11px] tracking-widest2 uppercase font-medium flex items-center justify-center gap-2 p-5">
+        Search
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ TRUST / ABOUT ============ -->
+<section id="about" class="max-w-7xl mx-auto px-5 md:px-8 py-24 md:py-32 grid md:grid-cols-2 gap-14 items-center">
+  <div class="reveal order-2 md:order-1">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80" alt="Modern residence" class="w-full h-[420px] object-cover" />
+  </div>
+  <div class="reveal order-1 md:order-2">
+    <div class="flex items-center gap-3 mb-5">
+      <span class="gold-line"></span>
+      <span class="text-gold text-[11px] tracking-widest2 uppercase">About Kainat Properties</span>
+    </div>
+    <h2 class="font-display text-3xl md:text-[2.6rem] leading-tight mb-6">Real Estate Built on<br>Trust, Vision &amp; Opportunity</h2>
+    <p class="text-taupe-dark leading-relaxed mb-4" style="color:var(--taupe-dark)">
+      Kainat Properties helps clients discover suitable properties and investment opportunities with professional, personalised guidance — from first enquiry to final decision.
+    </p>
+    <p class="text-taupe-dark leading-relaxed mb-8" style="color:var(--taupe-dark)">
+      Every client's requirements are different, and we take the time to understand your goals before recommending an opportunity.
+    </p>
+    <a href="#about" class="inline-flex items-center gap-2 text-[12px] tracking-widest2 uppercase border-b border-gold pb-1 text-charcoal">Learn More About Us →</a>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="bg-charcoal py-16 md:py-20">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid grid-cols-2 md:grid-cols-4 gap-10 text-center">
+    <div class="reveal">
+      <div class="font-display text-4xl md:text-5xl text-gold mb-2 counter" data-target="10">0</div>
+      <p class="text-[11px] md:text-xs tracking-widest2 uppercase text-ivory-2/70">K+ Social Community</p>
+    </div>
+    <div class="reveal">
+      <div class="font-display text-4xl md:text-5xl text-gold mb-2 counter" data-target="100">0</div>
+      <p class="text-[11px] md:text-xs tracking-widest2 uppercase text-ivory-2/70">+ Property Opportunities</p>
+    </div>
+    <div class="reveal">
+      <div class="font-display text-4xl md:text-5xl text-gold mb-2">Professional</div>
+      <p class="text-[11px] md:text-xs tracking-widest2 uppercase text-ivory-2/70">Real Estate Guidance</p>
+    </div>
+    <div class="reveal">
+      <div class="font-display text-4xl md:text-5xl text-gold mb-2">Pakistan</div>
+      <p class="text-[11px] md:text-xs tracking-widest2 uppercase text-ivory-2/70">Market Focus</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED PROPERTIES ============ -->
+<section id="properties" class="max-w-7xl mx-auto px-5 md:px-8 py-24 md:py-32">
+  <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-14 gap-4 reveal">
+    <div>
+      <div class="flex items-center gap-3 mb-4">
+        <span class="gold-line"></span>
+        <span class="text-gold text-[11px] tracking-widest2 uppercase">Featured Properties</span>
+      </div>
+      <h2 class="font-display text-3xl md:text-[2.6rem]">Explore Some of Our Latest Opportunities</h2>
+    </div>
+    <a href="#properties" class="text-[12px] tracking-widest2 uppercase border-b border-gold pb-1 shrink-0">View All Properties →</a>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-8">
+    <!-- Card 1 -->
+    <div class="prop-card reveal group">
+      <div class="relative overflow-hidden h-64">
+        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800&q=80" class="w-full h-full object-cover" alt="Luxury Family Residence in Lahore">
+        <span class="absolute top-4 left-4 bg-gold text-charcoal text-[10px] tracking-widest2 uppercase px-3 py-1.5 font-medium">Featured</span>
+      </div>
+      <div class="bg-white p-6 border border-t-0 border-black/5">
+        <h3 class="font-display text-xl mb-1">Luxury Family Residence</h3>
+        <p class="text-taupe text-sm mb-4" style="color:var(--taupe)">Lahore, Pakistan</p>
+        <p class="text-xs tracking-wide text-taupe-dark mb-5" style="color:var(--taupe-dark)">5 Beds • 6 Baths • 1 Kanal</p>
+        <div class="flex items-center justify-between border-t border-black/5 pt-5">
+          <span class="font-display text-lg text-gold">PKR 8.5 Crore</span>
+          <a href="#properties" class="text-[11px] tracking-widest2 uppercase border-b border-charcoal pb-1">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="prop-card reveal group">
+      <div class="relative overflow-hidden h-64">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" class="w-full h-full object-cover" alt="Modern apartment in Islamabad">
+        <span class="absolute top-4 left-4 bg-charcoal text-ivory text-[10px] tracking-widest2 uppercase px-3 py-1.5 font-medium">New</span>
+      </div>
+      <div class="bg-white p-6 border border-t-0 border-black/5">
+        <h3 class="font-display text-xl mb-1">Modern City Apartment</h3>
+        <p class="text-taupe text-sm mb-4" style="color:var(--taupe)">Islamabad, Pakistan</p>
+        <p class="text-xs tracking-wide text-taupe-dark mb-5" style="color:var(--taupe-dark)">3 Beds • 3 Baths • 2200 Sq Ft</p>
+        <div class="flex items-center justify-between border-t border-black/5 pt-5">
+          <span class="font-display text-lg text-gold">PKR 3.2 Crore</span>
+          <a href="#properties" class="text-[11px] tracking-widest2 uppercase border-b border-charcoal pb-1">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="prop-card reveal group">
+      <div class="relative overflow-hidden h-64">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" class="w-full h-full object-cover" alt="Commercial plot in Karachi">
+        <span class="absolute top-4 left-4 bg-charcoal text-ivory text-[10px] tracking-widest2 uppercase px-3 py-1.5 font-medium">Investment</span>
+      </div>
+      <div class="bg-white p-6 border border-t-0 border-black/5">
+        <h3 class="font-display text-xl mb-1">Commercial Plot — DHA</h3>
+        <p class="text-taupe text-sm mb-4" style="color:var(--taupe)">Karachi, Pakistan</p>
+        <p class="text-xs tracking-wide text-taupe-dark mb-5" style="color:var(--taupe-dark)">500 Sq Yd • Corner Plot</p>
+        <div class="flex items-center justify-between border-t border-black/5 pt-5">
+          <span class="font-display text-lg text-gold">PKR 5.9 Crore</span>
+          <a href="#properties" class="text-[11px] tracking-widest2 uppercase border-b border-charcoal pb-1">View</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="text-center text-xs text-taupe mt-8" style="color:var(--taupe)">Demo listings shown for design purposes — connect real property data before launch.</p>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="bg-ivory2 py-24 md:py-32">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center max-w-xl mx-auto mb-16 reveal">
+      <div class="flex items-center justify-center gap-3 mb-5">
+        <span class="gold-line"></span>
+        <span class="text-gold text-[11px] tracking-widest2 uppercase">Why Kainat Properties</span>
+        <span class="gold-line"></span>
+      </div>
+      <h2 class="font-display text-3xl md:text-[2.6rem]">Why Choose Kainat Properties?</h2>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-8">
+      <div class="reveal text-center px-4">
+        <div class="w-14 h-14 rounded-full border border-gold flex items-center justify-center mx-auto mb-5">
+          <svg width="22" height="22" stroke="currentColor" class="text-gold" fill="none" stroke-width="1.4" viewBox="0 0 24 24"><path d="M12 3l9 6-9 6-9-6 9-6z"/><path d="M3 15l9 6 9-6"/></svg>
+        </div>
+        <h3 class="font-display text-lg mb-2">Professional Guidance</h3>
+        <p class="text-sm text-taupe-dark leading-relaxed" style="color:var(--taupe-dark)">Get assistance throughout your entire property journey.</p>
+      </div>
+      <div class="reveal text-center px-4">
+        <div class="w-14 h-14 rounded-full border border-gold flex items-center justify-center mx-auto mb-5">
+          <svg width="22" height="22" stroke="currentColor" class="text-gold" fill="none" stroke-width="1.4" viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        </div>
+        <h3 class="font-display text-lg mb-2">Trusted Approach</h3>
+        <p class="text-sm text-taupe-dark leading-relaxed" style="color:var(--taupe-dark)">Clear communication and client-focused service.</p>
+      </div>
+      <div class="reveal text-center px-4">
+        <div class="w-14 h-14 rounded-full border border-gold flex items-center justify-center mx-auto mb-5">
+          <svg width="22" height="22" stroke="currentColor" class="text-gold" fill="none" stroke-width="1.4" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        </div>
+        <h3 class="font-display text-lg mb-2">Curated Opportunities</h3>
+        <p class="text-sm text-taupe-dark leading-relaxed" style="color:var(--taupe-dark)">Discover carefully selected property opportunities.</p>
+      </div>
+      <div class="reveal text-center px-4">
+        <div class="w-14 h-14 rounded-full border border-gold flex items-center justify-center mx-auto mb-5">
+          <svg width="22" height="22" stroke="currentColor" class="text-gold" fill="none" stroke-width="1.4" viewBox="0 0 24 24"><path d="M20 21a8 8 0 10-16 0"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <h3 class="font-display text-lg mb-2">Personal Attention</h3>
+        <p class="text-sm text-taupe-dark leading-relaxed" style="color:var(--taupe-dark)">Every client's requirement is treated as unique.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="max-w-7xl mx-auto px-5 md:px-8 py-24 md:py-32">
+  <div class="flex items-center gap-3 mb-5 reveal">
+    <span class="gold-line"></span>
+    <span class="text-gold text-[11px] tracking-widest2 uppercase">Our Services</span>
+  </div>
+  <h2 class="font-display text-3xl md:text-[2.6rem] mb-14 max-w-lg reveal">Guidance at Every Stage of Your Property Journey</h2>
+
+  <div class="grid md:grid-cols-3 gap-px bg-black/5 reveal">
+    <div class="bg-white p-8 hover:bg-charcoal group transition-colors duration-300">
+      <span class="font-display text-3xl text-gold">01</span>
+      <h3 class="font-display text-xl mt-4 mb-2 group-hover:text-ivory">Property Buying</h3>
+      <p class="text-sm text-taupe-dark group-hover:text-ivory-2/70" style="color:var(--taupe-dark)">Helping clients discover properties matching their requirements and budget.</p>
+    </div>
+    <div class="bg-white p-8 hover:bg-charcoal group transition-colors duration-300">
+      <span class="font-display text-3xl text-gold">02</span>
+      <h3 class="font-display text-xl mt-4 mb-2 group-hover:text-ivory">Property Selling</h3>
+      <p class="text-sm text-taupe-dark group-hover:text-ivory-2/70" style="color:var(--taupe-dark)">Professional assistance for property owners looking to sell.</p>
+    </div>
+    <div class="bg-white p-8 hover:bg-charcoal group transition-colors duration-300">
+      <span class="font-display text-3xl text-gold">03</span>
+      <h3 class="font-display text-xl mt-4 mb-2 group-hover:text-ivory">Property Investment</h3>
+      <p class="text-sm text-taupe-dark group-hover:text-ivory-2/70" style="color:var(--taupe-dark)">Helping investors evaluate real estate opportunities.</p>
+    </div>
+    <div class="bg-white p-8 hover:bg-charcoal group transition-colors duration-300">
+      <span class="font-display text-3xl text-gold">04</span>
+      <h3 class="font-display text-xl mt-4 mb-2 group-hover:text-ivory">Property Consultation</h3>
+      <p class="text-sm text-taupe-dark group-hover:text-ivory-2/70" style="color:var(--taupe-dark)">Personalised guidance for every property decision.</p>
+    </div>
+    <div class="bg-white p-8 hover:bg-charcoal group transition-colors duration-300">
+      <span class="font-display text-3xl text-gold">05</span>
+      <h3 class="font-display text-xl mt-4 mb-2 group-hover:text-ivory">Commercial Properties</h3>
+      <p class="text-sm text-taupe-dark group-hover:text-ivory-2/70" style="color:var(--taupe-dark)">Commercial opportunities for businesses and investors.</p>
+    </div>
+    <div class="bg-white p-8 hover:bg-charcoal group transition-colors duration-300">
+      <span class="font-display text-3xl text-gold">06</span>
+      <h3 class="font-display text-xl mt-4 mb-2 group-hover:text-ivory">Residential Properties</h3>
+      <p class="text-sm text-taupe-dark group-hover:text-ivory-2/70" style="color:var(--taupe-dark)">Homes, apartments, plots and family residences.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INVESTMENT ============ -->
+<section id="investment" class="bg-charcoal py-24 md:py-32">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid md:grid-cols-2 gap-14 items-center">
+    <div class="reveal">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="gold-line"></span>
+        <span class="text-gold text-[11px] tracking-widest2 uppercase">Investment Opportunities</span>
+      </div>
+      <h2 class="font-display text-3xl md:text-[2.6rem] text-ivory mb-6">Invest With Confidence</h2>
+      <p class="leading-relaxed mb-8" style="color:var(--ivory-2);opacity:.8">
+        Real estate investment can be a major financial decision. Kainat Properties helps clients explore opportunities based on location, property type, budget and investment objectives.
+      </p>
+      <a href="#investment" class="btn-gold inline-block px-7 py-3.5 text-[12px] tracking-widest2 uppercase font-medium">Discuss an Investment</a>
+    </div>
+    <div class="reveal">
+      <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=900&q=80" class="w-full h-[420px] object-cover" alt="Investment property view">
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="max-w-7xl mx-auto px-5 md:px-8 py-24 md:py-32">
+  <div class="text-center max-w-xl mx-auto mb-16 reveal">
+    <div class="flex items-center justify-center gap-3 mb-5">
+      <span class="gold-line"></span>
+      <span class="text-gold text-[11px] tracking-widest2 uppercase">Testimonials</span>
+      <span class="gold-line"></span>
+    </div>
+    <h2 class="font-display text-3xl md:text-[2.6rem]">What Our Clients Say</h2>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="bg-ivory2 p-8 reveal">
+      <div class="text-gold mb-4 tracking-widest">★★★★★</div>
+      <p class="text-taupe-dark text-sm leading-relaxed mb-6" style="color:var(--taupe-dark)">"Client testimonial placeholder — replace with a verified review once available."</p>
+      <p class="font-display text-sm">Client Name</p>
+      <p class="text-xs text-taupe" style="color:var(--taupe)">Lahore</p>
+    </div>
+    <div class="bg-ivory2 p-8 reveal">
+      <div class="text-gold mb-4 tracking-widest">★★★★★</div>
+      <p class="text-taupe-dark text-sm leading-relaxed mb-6" style="color:var(--taupe-dark)">"Client testimonial placeholder — replace with a verified review once available."</p>
+      <p class="font-display text-sm">Client Name</p>
+      <p class="text-xs text-taupe" style="color:var(--taupe)">Islamabad</p>
+    </div>
+    <div class="bg-ivory2 p-8 reveal">
+      <div class="text-gold mb-4 tracking-widest">★★★★★</div>
+      <p class="text-taupe-dark text-sm leading-relaxed mb-6" style="color:var(--taupe-dark)">"Client testimonial placeholder — replace with a verified review once available."</p>
+      <p class="font-display text-sm">Client Name</p>
+      <p class="text-xs text-taupe" style="color:var(--taupe)">Karachi</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOCIAL / INSTAGRAM ============ -->
+<section class="bg-ivory2 py-24 md:py-32">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 text-center">
+    <div class="flex items-center justify-center gap-3 mb-5 reveal">
+      <span class="gold-line"></span>
+      <span class="text-gold text-[11px] tracking-widest2 uppercase">Instagram</span>
+      <span class="gold-line"></span>
+    </div>
+    <h2 class="font-display text-3xl md:text-[2.6rem] mb-4 reveal">Follow Kainat Properties</h2>
+    <p class="text-taupe-dark mb-12 max-w-md mx-auto" style="color:var(--taupe-dark)">Property opportunities, market insights and real estate updates.</p>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10 reveal">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=500&q=70" class="aspect-square object-cover w-full">
+      <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=500&q=70" class="aspect-square object-cover w-full">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=500&q=70" class="aspect-square object-cover w-full">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=500&q=70" class="aspect-square object-cover w-full">
+    </div>
+
+    <a href="https://instagram.com/kainatproperties" target="_blank" class="btn-outline inline-block px-8 py-3.5 text-[12px] tracking-widest2 uppercase" style="border-color:var(--charcoal);color:var(--charcoal)">Follow @kainatproperties</a>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section id="contact" class="bg-charcoal py-24 md:py-28 text-center">
+  <div class="max-w-2xl mx-auto px-5 reveal">
+    <h2 class="font-display text-3xl md:text-5xl text-ivory mb-6 leading-tight">Your Next Property Could Be One Conversation Away.</h2>
+    <p class="mb-10" style="color:var(--ivory-2);opacity:.75">Tell us what you're looking for and let our team help you explore the right opportunity.</p>
+    <div class="flex flex-wrap gap-4 justify-center">
+      <a href="https://wa.me/923040882985?text=Assalam%20o%20Alaikum%2C%20I%20am%20interested%20in%20learning%20more%20about%20Kainat%20Properties." target="_blank" class="btn-gold px-8 py-3.5 text-[12px] tracking-widest2 uppercase font-medium">WhatsApp Us</a>
+      <a href="tel:+923040882985" class="btn-outline px-8 py-3.5 text-[12px] tracking-widest2 uppercase">Call Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-charcoal2 text-ivory-2 pt-20 pb-8" style="color:var(--ivory-2)">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 grid md:grid-cols-4 gap-12 mb-16">
+    <div>
+      <span class="font-display text-2xl text-ivory">KAINAT<span class="text-gold">.</span></span>
+      <p class="text-sm opacity-60 mt-4 leading-relaxed">Professional real estate solutions and property opportunities across Pakistan.</p>
+    </div>
+    <div>
+      <h4 class="text-[11px] tracking-widest2 uppercase text-gold mb-5">Quick Links</h4>
+      <ul class="space-y-3 text-sm opacity-70">
+        <li><a href="#">Home</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#investment">Investment</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-[11px] tracking-widest2 uppercase text-gold mb-5">Contact</h4>
+      <ul class="space-y-3 text-sm opacity-70">
+        <li><a href="tel:+923040882985">0304 0882985</a></li>
+        <li><a href="https://wa.me/923040882985">+92 304 0882985</a></li>
+        <li><a href="mailto:investwithkainat@gmail.com">investwithkainat@gmail.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-[11px] tracking-widest2 uppercase text-gold mb-5">Legal</h4>
+      <ul class="space-y-3 text-sm opacity-70">
+        <li><a href="#contact">Privacy Policy</a></li>
+        <li><a href="#contact">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10 pt-8">
+    <p class="text-center text-xs opacity-50">© 2026 Kainat Properties. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ STICKY MOBILE CONTACT BAR ============ -->
+<div class="fixed bottom-0 left-0 w-full z-50 lg:hidden grid grid-cols-2 border-t border-black/10">
+  <a href="https://wa.me/923040882985?text=Assalam%20o%20Alaikum%2C%20I%20am%20interested%20in%20learning%20more%20about%20Kainat%20Properties." target="_blank" class="bg-gold text-charcoal text-center py-4 text-[12px] tracking-widest2 uppercase font-medium flex items-center justify-center gap-2">
+    WhatsApp
+  </a>
+  <a href="tel:+923040882985" class="bg-charcoal text-ivory text-center py-4 text-[12px] tracking-widest2 uppercase font-medium flex items-center justify-center gap-2">
+    Call Now
+  </a>
+</div>
+
+<script>
+  // Navbar scroll effect
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 40) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  });
+
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.15 });
+  reveals.forEach(el => io.observe(el));
+
+  // Counter animation
+  const counters = document.querySelectorAll('.counter');
+  const counterIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseInt(el.dataset.target, 10);
+        let current = 0;
+        const step = Math.max(1, Math.round(target / 40));
+        const t = setInterval(() => {
+          current += step;
+          if (current >= target) { current = target; clearInterval(t); }
+          el.textContent = current;
+        }, 30);
+        counterIO.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(el => counterIO.observe(el));
+
+  // Analytics event stubs — wire up to GA4 / Meta Pixel later
+  function trackEvent(name, params) {
+    if (window.gtag) gtag('event', name, params || {});
+    console.log('[analytics]', name, params || {});
+  }
+  document.querySelectorAll('a[href^="https://wa.me"]').forEach(a => {
+    a.addEventListener('click', () => trackEvent('whatsapp_click', { location: 'homepage' }));
+  });
+  document.querySelectorAll('a[href^="tel:"]').forEach(a => {
+    a.addEventListener('click', () => trackEvent('call_click', { location: 'homepage' }));
+  });
+</script>
+
+\n<script>\nconst propertyData=[\n{name:'Luxury Family Residence',location:'Lahore, Pakistan',type:'House',purpose:'Buy',beds:5,area:'1 Kanal',price:'PKR 8.5 Crore'},\n{name:'Modern City Apartment',location:'Islamabad, Pakistan',type:'Apartment',purpose:'Buy',beds:3,area:'2200 Sq Ft',price:'PKR 3.2 Crore'},\n{name:'Commercial Plot — DHA',location:'Lahore, Pakistan',type:'Commercial',purpose:'Invest',beds:0,area:'500 Sq Yd',price:'PKR 5.9 Crore'}\n];\nconst searchForm=document.querySelector('form');\nif(searchForm){searchForm.addEventListener('submit',e=>{e.preventDefault(); const vals=[...searchForm.querySelectorAll('select,input')].map(x=>x.value.trim().toLowerCase()); const [type,purpose,location]=vals; const matches=propertyData.filter(p=>(!type||type==='any type'||p.type.toLowerCase()===type)&&( !purpose||p.purpose.toLowerCase()===purpose)&&( !location||p.location.toLowerCase().includes(location))); document.getElementById('properties')?.scrollIntoView({behavior:'smooth'}); setTimeout(()=>alert(matches.length?`${matches.length} matching demo property listing(s) found.`:'No matching demo listings found. Please contact Kainat Properties.'),500);});}\n</script>\n</body>
+</html>
